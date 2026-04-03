@@ -1,8 +1,0 @@
-{
-	"InstallScripts" : 
-	[
-		"C:/Users/konod/OneDrive/Desktop/DevOps/Project_Sigma/build/cmake_install.cmake",
-		"C:/Users/konod/OneDrive/Desktop/DevOps/Project_Sigma/build/external/QHotkey/cmake_install.cmake"
-	],
-	"Parallel" : false
-}

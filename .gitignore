@@ -1,0 +1,12 @@
+build/ 
+Sigma/ 
+*.exe 
+*.dll 
+*.obj 
+CMakeCache.txt 
+CMakeFiles/ 
+*_autogen/ 
+.qtcreator/ 
+*.user 
+Debug/ 
+Release/ 

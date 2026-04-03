@@ -1,5 +1,0 @@
-set(__QT_DEPLOY_TARGET_qhotkey_FILE C:/Users/konod/OneDrive/Desktop/DevOps/Project_Sigma/build/external/QHotkey/libqhotkey.a)
-set(__QT_DEPLOY_TARGET_qhotkey_TYPE STATIC_LIBRARY)
-set(__QT_DEPLOY_TARGET_Project_Sigma_FILE C:/Users/konod/OneDrive/Desktop/DevOps/Project_Sigma/build/Project_Sigma.exe)
-set(__QT_DEPLOY_TARGET_Project_Sigma_TYPE EXECUTABLE)
-set(__QT_DEPLOY_TARGET_Project_Sigma_RUNTIME_DLLS C:/Qt/6.9.1/mingw_64/bin/Qt6Widgets.dll;C:/Qt/6.9.1/mingw_64/bin/Qt6Gui.dll;C:/Qt/6.9.1/mingw_64/bin/Qt6Core.dll)
