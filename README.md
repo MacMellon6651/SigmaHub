@@ -2,39 +2,35 @@
 ```markdown
 # SigmaHub v2
 
-<div align="center">
 
 ![Version](https://img.shields.io/badge/version-2.0-blue)
 ![Platform](https://img.shields.io/badge/platform-Windows-0078ff)
 ![C++](https://img.shields.io/badge/C++-17-00599C)
 ![Qt](https://img.shields.io/badge/Qt-6-41CD52)
 ![License](https://img.shields.io/badge/license-MIT-green)
-
 **Professional mouse automation tool for Windows**
 
-</div>
-
-## 📋 Description
+ 📋 Description
 
 SigmaHub is a desktop application for creating, recording and playing back mouse movement macros. Designed for automating repetitive tasks, testing UI, and mouse movement simulation with high precision.
 
-## ✨ Features
+✨ Features
 
-### 🎯 Macro Editor (Classic Mode)
+🎯 Macro Editor (Classic Mode)
 - Step-by-step macro builder with visual editor
 - Adjustable Y-axis (vertical) and X-axis (horizontal) movement
 - Configurable shot count and delay between steps
 - Left/right direction toggle
 - Save/load macros in Lua format
 
-### 📹 Recording Mode
+📹 Recording Mode
 - Real-time mouse movement capture
 - Adjustable recording sensitivity (1x - 2x)
 - Visual pattern display on interactive graph
 - Start/stop with customizable hotkey (default: F5)
 - LMB/RMB requirement toggle
 
-### 🖱️ Interactive Pattern Editor
+🖱️ Interactive Pattern Editor
 - Zoom in/out with mouse wheel
 - Pan with middle mouse button
 - Drag points to adjust trajectory
@@ -42,33 +38,33 @@ SigmaHub is a desktop application for creating, recording and playing back mouse
 - Insert new points between existing ones
 - Undo with Ctrl+Z
 
-### ⚡ Macro Execution
+⚡ Macro Execution
 - Multi-threaded playback with WinAPI SendInput
 - Humanization algorithm for natural movement
 - Smooth interpolation with sub-pixel accuracy
 - Real-time start/stop with hotkeys
 - Progress tracking
 
-### ⌨️ Hotkey System
+⌨️ Hotkey System
 - Bind any macro to a global hotkey
 - Support for modifier keys (Ctrl, Alt, Shift)
 - Toggle macro on/off with same hotkey
 - Visual feedback when macro is active
 
-### 🎨 User Interface
+🎨 User Interface
 - 3 themes: Classic (Blue), Neo (Green), AMOLED Onyx
 - Bilingual support: English / Русский
 - Transparent overlay widget with drag support
 - Slide-out settings panel
 - Animated transitions
 
-### 🔐 Security
+🔐 Security
 - License validation via Google Sheets
 - Hardware-based activation
 - Remember Me functionality
 - Expiration date tracking
 
-## 🛠️ Tech Stack
+🛠️ Tech Stack
 
 | Technology | Purpose |
 |------------|---------|
@@ -79,7 +75,7 @@ SigmaHub is a desktop application for creating, recording and playing back mouse
 | **QHotkey** | Global hotkey handling |
 | **CMake** | Build system |
 
-## 📦 Requirements
+📦 Requirements
 
 - Windows 10/11 (64-bit)
 - [Visual Studio 2019/2022](https://visualstudio.microsoft.com/) or [MinGW-w64](https://www.mingw-w64.org/)
@@ -89,7 +85,7 @@ SigmaHub is a desktop application for creating, recording and playing back mouse
   - Qt6::Network
 - [OpenCV](https://opencv.org/) (optional, for future features)
 
-## 🚀 Installation
+🚀 Installation
 
 ### Build from source
 
@@ -117,7 +113,7 @@ Check [Releases](https://github.com/YOUR_USERNAME/Project_Sigmav2/releases) page
 
 ### First Launch
 1. Launch `Project_Sigmav2.exe`
-2. Enter your license key
+2. Enter your license key 
 3. Check "Remember Me" for future sessions
 4. Click "AUTHENTICATE"
 
