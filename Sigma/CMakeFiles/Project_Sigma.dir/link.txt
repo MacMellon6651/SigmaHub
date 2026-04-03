@@ -1,0 +1,3 @@
+"C:\Program Files\CMake\bin\cmake.exe" -E rm -f CMakeFiles\Project_Sigma.dir/objects.a
+C:\Qt\Tools\mingw1310_64\bin\ar.exe qc CMakeFiles\Project_Sigma.dir/objects.a @CMakeFiles\Project_Sigma.dir\objects1.rsp
+C:\Qt\Tools\mingw1310_64\bin\c++.exe -mwindows -Wl,--whole-archive CMakeFiles\Project_Sigma.dir/objects.a -Wl,--no-whole-archive -o Project_Sigma.exe -Wl,--out-implib,libProject_Sigma.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\Project_Sigma.dir\linkLibs.rsp

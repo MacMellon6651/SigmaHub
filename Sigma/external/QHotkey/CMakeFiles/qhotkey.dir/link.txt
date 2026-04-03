@@ -1,0 +1,2 @@
+C:\Qt\Tools\mingw1310_64\bin\ar.exe qc libqhotkey.a CMakeFiles/qhotkey.dir/qhotkey_autogen/mocs_compilation.cpp.obj CMakeFiles/qhotkey.dir/QHotkey/qhotkey.cpp.obj CMakeFiles/qhotkey.dir/QHotkey/qhotkey_win.cpp.obj
+C:\Qt\Tools\mingw1310_64\bin\ranlib.exe libqhotkey.a

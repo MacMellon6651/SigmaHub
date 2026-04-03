@@ -1,0 +1,10 @@
+<RCC>
+    <qresource prefix="/">
+        <file>assets/fonts/Inter_18pt-ExtraBoldItalic.ttf</file>
+        <file>assets/fonts/Inter_18pt-Italic.ttf</file>
+        
+        <file>assets/backgrounds/bg_blue.png</file>
+        <file>assets/backgrounds/bg_green.png</file>
+        <file>assets/backgrounds/bg_gray.png</file>
+    </qresource>
+</RCC>

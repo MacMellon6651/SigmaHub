@@ -1,0 +1,5 @@
+# Hashes of file build rules.
+c862465a7765178fc7d087bb143fb4b8 CMakeFiles/Project_Sigma_autogen
+37db3712d96b708738b4389f7fe6e80b Project_Sigma_autogen/timestamp
+067e6ba14866caeac1f8cd6556d6ab8d external/QHotkey/CMakeFiles/qhotkey_autogen
+4ca8834a2df550bbf7b01e407a18e985 external/QHotkey/qhotkey_autogen/timestamp
